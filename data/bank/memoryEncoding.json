@@ -1,0 +1,442 @@
+[
+  {
+    "id": "me_e1",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "사과 · 의자 · 강아지 · 빨강 · 전화",
+    "answer": "사과, 의자, 강아지, 빨강, 전화",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e2",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "시계 · 우유 · 책 · 문 · 달",
+    "answer": "시계, 우유, 책, 문, 달",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e3",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "침대 · 사과 · 강 · 문 · 꽃",
+    "answer": "침대, 사과, 강, 문, 꽃",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e4",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "버스 · 달 · 꽃 · 사과 · 의자",
+    "answer": "버스, 달, 꽃, 사과, 의자",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e5",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "강아지 · 우산 · 책 · 강 · 손",
+    "answer": "강아지, 우산, 책, 강, 손",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e6",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "의자 · 시계 · 강아지 · 우유 · 문",
+    "answer": "의자, 시계, 강아지, 우유, 문",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e7",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "사과 · 강 · 책 · 문 · 꽃",
+    "answer": "사과, 강, 책, 문, 꽃",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e8",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "전화 · 의자 · 강 · 우유 · 시계",
+    "answer": "전화, 의자, 강, 우유, 시계",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e9",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "꽃 · 버스 · 사과 · 강 · 손",
+    "answer": "꽃, 버스, 사과, 강, 손",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_e10",
+    "domain": "memoryEncoding",
+    "difficulty": "easy",
+    "type": "immediateRecall",
+    "prompt": "강아지 · 문 · 책 · 달 · 우산",
+    "answer": "강아지, 문, 책, 달, 우산",
+    "instruction": "보호자가 아래 단어를 천천히 읽어줍니다. 30초 후 종이에 단어를 적어보세요."
+  },
+  {
+    "id": "me_m1",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "사과 · 토끼 · 해머 · 포도 · 강아지 · 가위 · 수박 · 사자",
+    "options": [
+      "사과",
+      "포도",
+      "수박",
+      "토끼",
+      "강아지",
+      "사자",
+      "해머",
+      "가위"
+    ],
+    "answer": "과일: 사과 · 포도 · 수박 / 동물: 토끼 · 강아지 · 사자 / 도구: 해머 · 가위",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m2",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "바나나 · 호랑이 · 드라이버 · 귤 · 토끼 · 톱 · 포도 · 말",
+    "options": [
+      "바나나",
+      "귤",
+      "포도",
+      "호랑이",
+      "토끼",
+      "말",
+      "드라이버",
+      "톱"
+    ],
+    "answer": "과일: 바나나 · 귤 · 포도 / 동물: 호랑이 · 토끼 · 말 / 도구: 드라이버 · 톱",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m3",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "수박 · 강아지 · 칼 · 딸기 · 사자 · 가위 · 사과 · 토끼",
+    "options": [
+      "수박",
+      "딸기",
+      "사과",
+      "강아지",
+      "사자",
+      "토끼",
+      "칼",
+      "가위"
+    ],
+    "answer": "과일: 수박 · 딸기 · 사과 / 동물: 강아지 · 사자 · 토끼 / 도구: 칼 · 가위",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m4",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "오렌지 · 말 · 망치 · 포도 · 토끼 · 나사못 · 바나나 · 강아지",
+    "options": [
+      "오렌지",
+      "포도",
+      "바나나",
+      "말",
+      "토끼",
+      "강아지",
+      "망치",
+      "나사못"
+    ],
+    "answer": "과일: 오렌지 · 포도 · 바나나 / 동물: 말 · 토끼 · 강아지 / 도구: 망치 · 나사못",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m5",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "수박 · 호랑이 · 가위 · 사과 · 토끼 · 드라이버 · 포도 · 강아지",
+    "options": [
+      "수박",
+      "사과",
+      "포도",
+      "호랑이",
+      "토끼",
+      "강아지",
+      "가위",
+      "드라이버"
+    ],
+    "answer": "과일: 수박 · 사과 · 포도 / 동물: 호랑이 · 토끼 · 강아지 / 도구: 가위 · 드라이버",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m6",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "배 · 사자 · 톱 · 귤 · 강아지 · 망치 · 딸기 · 토끼",
+    "options": [
+      "배",
+      "귤",
+      "딸기",
+      "사자",
+      "강아지",
+      "토끼",
+      "톱",
+      "망치"
+    ],
+    "answer": "과일: 배 · 귤 · 딸기 / 동물: 사자 · 강아지 · 토끼 / 도구: 톱 · 망치",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m7",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "포도 · 강아지 · 나사못 · 수박 · 말 · 가위 · 사과 · 호랑이",
+    "options": [
+      "포도",
+      "수박",
+      "사과",
+      "강아지",
+      "말",
+      "호랑이",
+      "나사못",
+      "가위"
+    ],
+    "answer": "과일: 포도 · 수박 · 사과 / 동물: 강아지 · 말 · 호랑이 / 도구: 나사못 · 가위",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m8",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "오렌지 · 토끼 · 칼 · 바나나 · 강아지 · 톱 · 사과 · 사자",
+    "options": [
+      "오렌지",
+      "바나나",
+      "사과",
+      "토끼",
+      "강아지",
+      "사자",
+      "칼",
+      "톱"
+    ],
+    "answer": "과일: 오렌지 · 바나나 · 사과 / 동물: 토끼 · 강아지 · 사자 / 도구: 칼 · 톱",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m9",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "사과 · 말 · 가위 · 포도 · 강아지 · 드라이버 · 수박 · 토끼",
+    "options": [
+      "사과",
+      "포도",
+      "수박",
+      "말",
+      "강아지",
+      "토끼",
+      "가위",
+      "드라이버"
+    ],
+    "answer": "과일: 사과 · 포도 · 수박 / 동물: 말 · 강아지 · 토끼 / 도구: 가위 · 드라이버",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_m10",
+    "domain": "memoryEncoding",
+    "difficulty": "medium",
+    "type": "categorization",
+    "prompt": "귤 · 사자 · 망치 · 딸기 · 토끼 · 톱 · 포도 · 강아지",
+    "options": [
+      "귤",
+      "딸기",
+      "포도",
+      "사자",
+      "토끼",
+      "강아지",
+      "망치",
+      "톱"
+    ],
+    "answer": "과일: 귤 · 딸기 · 포도 / 동물: 사자 · 토끼 · 강아지 / 도구: 망치 · 톱",
+    "instruction": "다음 8개 단어를 범주(과일/동물/도구)로 나눠 외운 뒤 회상하세요."
+  },
+  {
+    "id": "me_h1",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🌳 나무 · 🚗 자동차 · 📚 책 · 🐟 물고기 · 🌞 태양",
+    "options": [
+      "나무",
+      "자동차",
+      "책",
+      "물고기",
+      "태양"
+    ],
+    "answer": "🌳=나무, 🚗=자동차, 📚=책, 🐟=물고기, 🌞=태양",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h2",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🍎 사과 · 🏠 집 · 🌙 달 · 🐶 강아지 · ⌚ 시계",
+    "options": [
+      "사과",
+      "집",
+      "달",
+      "강아지",
+      "시계"
+    ],
+    "answer": "🍎=사과, 🏠=집, 🌙=달, 🐶=강아지, ⌚=시계",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h3",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🌸 꽃 · 🚌 버스 · 🍌 바나나 · ⌚ 시계 · 🌧️ 비",
+    "options": [
+      "꽃",
+      "버스",
+      "바나나",
+      "시계",
+      "비"
+    ],
+    "answer": "🌸=꽃, 🚌=버스, 🍌=바나나, ⌚=시계, 🌧️=비",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h4",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🐱 고양이 · 🌳 나무 · 🚲 자전거 · 🌞 태양 · 📚 책",
+    "options": [
+      "고양이",
+      "나무",
+      "자전거",
+      "태양",
+      "책"
+    ],
+    "answer": "🐱=고양이, 🌳=나무, 🚲=자전거, 🌞=태양, 📚=책",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h5",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🐟 물고기 · 🏠 집 · 🌙 달 · 🐶 강아지 · 🌸 꽃",
+    "options": [
+      "물고기",
+      "집",
+      "달",
+      "강아지",
+      "꽃"
+    ],
+    "answer": "🐟=물고기, 🏠=집, 🌙=달, 🐶=강아지, 🌸=꽃",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h6",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🚗 자동차 · 🍎 사과 · 📚 책 · 🌧️ 비 · 🐱 고양이",
+    "options": [
+      "자동차",
+      "사과",
+      "책",
+      "비",
+      "고양이"
+    ],
+    "answer": "🚗=자동차, 🍎=사과, 📚=책, 🌧️=비, 🐱=고양이",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h7",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "⌚ 시계 · 🌙 달 · 🚌 버스 · 🌳 나무 · 🐶 강아지",
+    "options": [
+      "시계",
+      "달",
+      "버스",
+      "나무",
+      "강아지"
+    ],
+    "answer": "⌚=시계, 🌙=달, 🚌=버스, 🌳=나무, 🐶=강아지",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h8",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🌞 태양 · 🌸 꽃 · 🚲 자전거 · 🏠 집 · 🍌 바나나",
+    "options": [
+      "태양",
+      "꽃",
+      "자전거",
+      "집",
+      "바나나"
+    ],
+    "answer": "🌞=태양, 🌸=꽃, 🚲=자전거, 🏠=집, 🍌=바나나",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h9",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "📚 책 · 🌧️ 비 · 🐟 물고기 · 🚗 자동차 · 🌙 달",
+    "options": [
+      "책",
+      "비",
+      "물고기",
+      "자동차",
+      "달"
+    ],
+    "answer": "📚=책, 🌧️=비, 🐟=물고기, 🚗=자동차, 🌙=달",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  },
+  {
+    "id": "me_h10",
+    "domain": "memoryEncoding",
+    "difficulty": "hard",
+    "type": "pictureWordAssociation",
+    "prompt": "🐱 고양이 · 🌳 나무 · 🌞 태양 · 📚 책 · 🏠 집",
+    "options": [
+      "고양이",
+      "나무",
+      "태양",
+      "책",
+      "집"
+    ],
+    "answer": "🐱=고양이, 🌳=나무, 🌞=태양, 📚=책, 🏠=집",
+    "instruction": "왼쪽 그림과 오른쪽 단어를 쌍으로 기억하세요. 1분 후 가리고 연결 선을 그으세요."
+  }
+]

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant short (@media (max-height: 700px));
+@custom-variant wide (@media (min-width: 900px));
+
+@theme {
+  --color-hj-stage: #f3ead7;
+  --color-hj-stage-deep: #e8dcc2;
+  --color-hj-ink: #1a1612;
+  --color-hj-tile: #fffaf3;
+  --color-hj-muted: #5b4a37;
+  --color-hj-edge: #8a7559;
+  --color-hj-brand: #8a5a2b;
+  --color-hj-off: #ebe0c8;
+  --color-hj-right: #166534;
+  --color-hj-right-soft: #dcfce7;
+  --color-hj-right-deep: #14532d;
+  --color-hj-wrong: #9f1239;
+  --color-hj-wrong-soft: #ffe4e6;
+  --color-hj-wrong-deep: #881337;
+  --animate-hj-shake: hj-shake 260ms;
+  --animate-hj-pop: hj-pop 180ms ease-out;
+  @keyframes hj-shake { 20% { translate: -6px 0; } 40% { translate: 6px 0; } 60% { translate: -4px 0; } 80% { translate: 4px 0; } }
+  @keyframes hj-pop { from { transform: scale(0.96); opacity: 0.4; } to { transform: none; opacity: 1; } }
+  --animate-hj-fade: hj-fade 150ms ease-out;
+  --animate-hj-check: hj-check 340ms cubic-bezier(0.2, 0.9, 0.3, 1.25);
+  --animate-hj-ring: hj-ring 700ms ease-out 100ms;
+  --animate-hj-shake-slow: hj-shake 420ms 120ms;
+  @keyframes hj-fade { from { opacity: 0; } }
+  @keyframes hj-check { 0% { scale: 0.4; opacity: 0; } 60% { scale: 1.12; opacity: 1; } 100% { scale: 1; } }
+  @keyframes hj-ring { from { opacity: 0.7; scale: 1; } to { opacity: 0; scale: 1.7; } }
+}
+
+.hj-stage :focus-visible { outline: 4px solid var(--color-hj-ink); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .hj-stage *, .hj-stage *::before, .hj-stage *::after { animation: none !important; transition: none !important; }
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}

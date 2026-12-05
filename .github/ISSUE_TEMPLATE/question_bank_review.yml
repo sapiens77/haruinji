@@ -1,0 +1,32 @@
+name: Question Bank Review / Fix
+description: Report a typo, ambiguous option, stale date/fact, or wording improvement in data/bank/*.json
+title: "[Bank]: "
+labels: ["question-bank"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Cognitive domain
+      options:
+        - orientation
+        - selectiveAttention
+        - memoryEncoding
+        - numberConcepts
+        - semanticAssociation
+        - attentionSwitching
+        - delayedRecall
+        - selfExpression
+    validations:
+      required: true
+  - type: input
+    id: question_id
+    attributes:
+      label: Question ID (if applicable)
+      placeholder: "e.g., ori_e1, nc_m6"
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue & suggested revision
+      description: Explain what needs correction (ambiguous distractor, typo, outdated reference, phrasing).
+    validations:
+      required: true

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "se_e1",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제 이름은 __________ 입니다. 제 이름을 적어보세요.",
+    "answer": "예시: 김영희 (정답 없음. 본인이 적은 이름을 그대로 수용하고 긍정적 피드백을 줍니다.)",
+    "instruction": "빈칸에 본인 이름을 써보세요."
+  },
+  {
+    "id": "se_e2",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제 나이는 __________ 세입니다.",
+    "answer": "예시: 75 (정답 없음. 본인 나이를 적도록 격려합니다.)",
+    "instruction": "나이를 숫자로 적어보세요."
+  },
+  {
+    "id": "se_e3",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제가 가장 좋아하는 음식은 __________ 입니다.",
+    "answer": "예시: 김치찌개 (정답 없음. 좋아하는 음식을 자유롭게 적도록 합니다.)",
+    "instruction": "좋아하는 음식 한 가지를 적어보세요."
+  },
+  {
+    "id": "se_e4",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제가 가장 좋아하는 계절은 __________ 입니다.",
+    "answer": "예시: 가을 (정답 없음.)",
+    "instruction": "좋아하는 계절 하나를 적어보세요."
+  },
+  {
+    "id": "se_e5",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제가 가장 좋아하는 색깔은 __________ 입니다.",
+    "answer": "예시: 빨강 (정답 없음.)",
+    "instruction": "좋아하는 색을 적어보세요."
+  },
+  {
+    "id": "se_e6",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "저는 __________ 에서 살고 있습니다.",
+    "answer": "예시: 서울시 중구 (정답 없음.)",
+    "instruction": "사는 동네나 지역을 적어보세요."
+  },
+  {
+    "id": "se_e7",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "함께 사는 가족은 __________ 명입니다.",
+    "answer": "예시: 2명 (정답 없음.)",
+    "instruction": "가족 수를 적어보세요."
+  },
+  {
+    "id": "se_e8",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제가 가장 좋아하는 취미는 __________ 입니다.",
+    "answer": "예시: 산책 (정답 없음.)",
+    "instruction": "즐겨 하는 취미 한 가지를 적어보세요."
+  },
+  {
+    "id": "se_e9",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제가 잘하는 일은 __________ 입니다.",
+    "answer": "예시: 요리 (정답 없음. 학습자의 강점을 발견해 칭찬합니다.)",
+    "instruction": "자신 있게 할 수 있는 한 가지를 적어보세요."
+  },
+  {
+    "id": "se_e10",
+    "domain": "selfExpression",
+    "difficulty": "easy",
+    "type": "selfIntroduction",
+    "prompt": "제게 소중한 물건은 __________ 입니다.",
+    "answer": "예시: 손목시계 (정답 없음.)",
+    "instruction": "소중하게 여기는 물건 하나를 적어보세요."
+  },
+  {
+    "id": "se_m1",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "diaryRecall",
+    "prompt": "오늘 아침에 드신 음식을 한 문장으로 써보세요.",
+    "answer": "예시: 밥과 미역국, 김치를 먹었습니다. (회상된 내용 그대로 수용)",
+    "instruction": "아침 식사 내용을 회상해 적어봅니다."
+  },
+  {
+    "id": "se_m2",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "diaryRecall",
+    "prompt": "오늘 만난 사람이나 뵌 분을 써보세요.",
+    "answer": "예시: 아들, 이웃집 김댁 (만난 사람이 없으면 '없음'이라고 적어도 됩니다.)",
+    "instruction": "오늘 접촉한 사람을 떠올려 적어봅니다."
+  },
+  {
+    "id": "se_m3",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "diaryRecall",
+    "prompt": "오늘 하루 중 가장 기억에 남는 일을 세 줄로 써보세요.",
+    "answer": "예시: 1) 산책을 다녀왔습니다. 2) 손자에게 전화를 걸었습니다. 3) 해가 지는 하늘이 아름다웠습니다. (세 줄 미달이라도 내용이 있으면 인정합니다.)",
+    "instruction": "1번, 2번, 3번으로 나누어 각각 한 줄씩 적어봅니다."
+  },
+  {
+    "id": "se_m4",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "diaryRecall",
+    "prompt": "오늘 날씨는 어땠나요? 그 날씨에 대한 느낌도 함께 써보세요.",
+    "answer": "예시: 맑았습니다. 기분이 상쾌했습니다. (정답 없음.)",
+    "instruction": "날씨와 느낌을 한 문장으로 연결해 적어봅니다."
+  },
+  {
+    "id": "se_m5",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "diaryRecall",
+    "prompt": "오늘 가장 즐거웠던 순간과 그 이유를 써보세요.",
+    "answer": "예시: 손자와의 통화. 목소리를 들어서 기뻤습니다. (정답 없음.)",
+    "instruction": "즐거웠던 순간 하나를 골라 이유와 함께 적어봅니다."
+  },
+  {
+    "id": "se_m6",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "moodExpression",
+    "prompt": "오늘 기분은 어떤가요? 다음에서 골라 동그라미하세요.",
+    "options": [
+      "😊 매우 좋음",
+      "😐 보통",
+      "☹️ 슬픔",
+      "😠 화남"
+    ],
+    "answer": "예시: 😐 보통 (선택된 표정으로 현재 상태를 파악하고 공감합니다.)",
+    "instruction": "지금 느낌에 가장 가까운 표정을 선택합니다."
+  },
+  {
+    "id": "se_m7",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "moodExpression",
+    "prompt": "기분이 좋았던 때 했던 일을 써보세요.",
+    "answer": "예시: 좋아하는 음악을 들었습니다. (정답 없음.)",
+    "instruction": "기분이 좋았던 경험을 회상해 적어봅니다."
+  },
+  {
+    "id": "se_m8",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "moodExpression",
+    "prompt": "슬펐거나 속상했던 일이 있다면 써보세요. (없으면 '없음'이라고 써도 됩니다.)",
+    "answer": "예시: 없음 / 날씨가 흐려 마음이 무거웠습니다. (감정을 판단하지 않고 경청합니다.)",
+    "instruction": "부정적 감정도 자유롭게 표현할 수 있음을 안내합니다."
+  },
+  {
+    "id": "se_m9",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "moodExpression",
+    "prompt": "지금 내 마음을 색깔로 표현한다면 어떤 색인가요? 그 이유도 짧게 써보세요.",
+    "answer": "예시: 노랑. 따뜻한 햇살처럼 느껴져서입니다. (정답 없음. 창의적 표현을 격려합니다.)",
+    "instruction": "색과 이유를 연결해 감정의 은유적 표현을 시도합니다."
+  },
+  {
+    "id": "se_m10",
+    "domain": "selfExpression",
+    "difficulty": "medium",
+    "type": "moodExpression",
+    "prompt": "가족이나 친구에게 오늘 전하고 싶은 말을 한 문장으로 써보세요.",
+    "answer": "예시: 사랑합니다, 고맙습니다. (정답 없음. 표현 자체를 긍정합니다.)",
+    "instruction": "전하고 싶은 마음을 한 문장으로 정리해 적어봅니다."
+  },
+  {
+    "id": "se_h1",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "hometownMemory",
+    "prompt": "어린 시절 살았던 동네에 대해 5줄 이상 써보세요. 어떤 동네였고, 기억나는 풍경은 무엇인가요?",
+    "answer": "예시: 논이 많고 개울이 흐르는 시골이었습니다. 아침이면 닭 울음이 들렸고... (5줄 이상 회상 서사, 정답 없음.)",
+    "instruction": "5줄 이상 자유롭게 써보세요. 줄 수가 모자라면 더 써도 좋습니다."
+  },
+  {
+    "id": "se_h2",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "hometownMemory",
+    "prompt": "고향의 사계절 변화를 기억나는 대로 써보세요. 각 계절에 생각나는 풍경이나 일과를 포함하세요.",
+    "answer": "예시: 봄에는 개나리가 피고, 여름에는 더위를 피해 나무 그늘에 앉았습니다... (정답 없음.)",
+    "instruction": "봄·여름·가을·겨울 각각의 기억을 연결해 써봅니다."
+  },
+  {
+    "id": "se_h3",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "hometownMemory",
+    "prompt": "고향에서 함께 놀았던 친구나 이웃에 대한 추억을 써보세요. 누구와 무슨 놀이를 했는지 포함하세요.",
+    "answer": "예시: 동네 친구 영수와 구슬치기를 했습니다... (정답 없음.)",
+    "instruction": "상대방과의 관계와 놀이 내용을 구체적으로 떠올려 적어봅니다."
+  },
+  {
+    "id": "se_h4",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "hometownMemory",
+    "prompt": "고향에서 지냈던 특별한 명절이나 명절 풍경을 써보세요. 누가 모여 무엇을 했는지도 포함하세요.",
+    "answer": "예시: 설날에는 친척이 모여 세배를 하고 떡국을 먹었습니다... (정답 없음.)",
+    "instruction": "명절의 분위기와 가족·이웃과의 교류를 회상해 적어봅니다."
+  },
+  {
+    "id": "se_h5",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "hometownMemory",
+    "prompt": "지금 고향을 떠올리면 어떤 기분이 드나요? 그 이유를 5줄 이상 써보세요.",
+    "answer": "예시: 그리움이 듭니다. 어릴 적 정겨운 이웃들이 그리워서입니다... (정답 없음.)",
+    "instruction": "현재의 느낌과 고향 추억을 연결해 5줄 이상 서술합니다."
+  },
+  {
+    "id": "se_h6",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "freeExpression",
+    "prompt": "미래의 나에게 쓰는 짧은 편지를 써보세요. 하고 싶은 말이나 바라는 점을 포함하세요.",
+    "answer": "예시: 사랑하는 나에게, 항상 건강하길 바랍니다... (정답 없음. 문서 형식 표현 연습.)",
+    "instruction": "편지 형식으로 자유롭게 써봅니다."
+  },
+  {
+    "id": "se_h7",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "freeExpression",
+    "prompt": "제게 가장 소중한 기억 하나를 자세히 들려주세요. 언제, 어디서, 무엇이 있었는지 포함하세요.",
+    "answer": "예시: 첫아이를 안았던 날... (정답 없음. 의미 있는 회상을 지지합니다.)",
+    "instruction": "한 가지 기억을 선택해 5줄 이상 상세히 서술합니다."
+  },
+  {
+    "id": "se_h8",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "freeExpression",
+    "prompt": "지금 가장 하고 싶은 일이나 꿈이 있다면 자유롭게 써보세요.",
+    "answer": "예시: 손주들과 여행가고 싶습니다. (정답 없음. 소망 표현을 수용합니다.)",
+    "instruction": "제한 없이 원하는 것을 적어봅니다."
+  },
+  {
+    "id": "se_h9",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "freeExpression",
+    "prompt": "자신을 가장 잘 나타내는 사물 하나를 골라 그 이유를 써보세요.",
+    "answer": "예시: 차. 묵묵히 제 길을 가고 싶어서입니다. (정답 없음. 은유적 표현을 격려합니다.)",
+    "instruction": "사물과 자신을 은유로 연결해 표현해 봅니다."
+  },
+  {
+    "id": "se_h10",
+    "domain": "selfExpression",
+    "difficulty": "hard",
+    "type": "freeExpression",
+    "prompt": "최근 읽은 책, 본 영화, 들은 노래 중에서 가장 인상 깊었던 것을 골라 감상평을 써보세요.",
+    "answer": "예시: 영화 '파친코'. 가족의 역사를 돌아보게 했습니다. (정답 없음. 문화적 감상 표현 연습.)",
+    "instruction": "작품의 제목과 함께 느낀 점을 적어봅니다."
+  }
+]

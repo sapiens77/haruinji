@@ -1,0 +1,452 @@
+[
+  {
+    "id": "sem_e1",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'기쁘다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "즐겁다",
+      "슬프다",
+      "화나다",
+      "덥다"
+    ],
+    "answer": "즐겁다",
+    "instruction": "'기쁘다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e2",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'슬프다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "서글프다",
+      "기쁘다",
+      "즐겁다",
+      "화나다"
+    ],
+    "answer": "서글프다",
+    "instruction": "'슬프다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e3",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'예쁘다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "아름답다",
+      "못생기다",
+      "추하다",
+      "무섭다"
+    ],
+    "answer": "아름답다",
+    "instruction": "'예쁘다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e4",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'친절하다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "다정하다",
+      "무섭다",
+      "차갑다",
+      "무심하다"
+    ],
+    "answer": "다정하다",
+    "instruction": "'친절하다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e5",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'작다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "조그맣다",
+      "크다",
+      "거대하다",
+      "커다랗다"
+    ],
+    "answer": "조그맣다",
+    "instruction": "'작다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e6",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'크다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "커다랗다",
+      "작다",
+      "조그맣다",
+      "가볍다"
+    ],
+    "answer": "커다랗다",
+    "instruction": "'크다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e7",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'밝다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "환하다",
+      "어둡다",
+      "캄캄하다",
+      "어두컴컴하다"
+    ],
+    "answer": "환하다",
+    "instruction": "'밝다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e8",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'어둡다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "캄캄하다",
+      "밝다",
+      "환하다",
+      "빛나다"
+    ],
+    "answer": "캄캄하다",
+    "instruction": "'어둡다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e9",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'깨끗하다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "청결하다",
+      "더럽다",
+      "지저분하다",
+      "흐리다"
+    ],
+    "answer": "청결하다",
+    "instruction": "'깨끗하다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_e10",
+    "domain": "semanticAssociation",
+    "difficulty": "easy",
+    "type": "synonym",
+    "prompt": "'시원하다'와 뜻이 비슷한 단어는 무엇인가요?",
+    "options": [
+      "상쾌하다",
+      "덥다",
+      "후덥지근하다",
+      "무덥다"
+    ],
+    "answer": "상쾌하다",
+    "instruction": "'시원하다'와 뜻이 비슷한 유의어를 고르세요."
+  },
+  {
+    "id": "sem_m1",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "사과, 바나나, 포도는 어떤 범주에 속할까요?",
+    "options": [
+      "과일",
+      "채소",
+      "의류",
+      "동물"
+    ],
+    "answer": "과일",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m2",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "배추, 무, 당근은 어떤 범주에 속할까요?",
+    "options": [
+      "채소",
+      "과일",
+      "의류",
+      "가전제품"
+    ],
+    "answer": "채소",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m3",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "양말, 바지, 모자는 어떤 범주에 속할까요?",
+    "options": [
+      "의류",
+      "과일",
+      "채소",
+      "동물"
+    ],
+    "answer": "의류",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m4",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "개, 고양이, 토끼는 어떤 범주에 속할까요?",
+    "options": [
+      "동물",
+      "과일",
+      "의류",
+      "가전제품"
+    ],
+    "answer": "동물",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m5",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "버스, 지하철, 택시는 어떤 범주에 속할까요?",
+    "options": [
+      "교통수단",
+      "과일",
+      "의류",
+      "장소"
+    ],
+    "answer": "교통수단",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m6",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "병원, 학교, 도서관은 어떤 범주에 속할까요?",
+    "options": [
+      "공공시설",
+      "과일",
+      "의류",
+      "음식"
+    ],
+    "answer": "공공시설",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m7",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "비누, 수건, 칫솔은 어떤 범주에 속할까요?",
+    "options": [
+      "위생용품",
+      "과일",
+      "의류",
+      "가전제품"
+    ],
+    "answer": "위생용품",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m8",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "텔레비전, 냉장고, 세탁기는 어떤 범주에 속할까요?",
+    "options": [
+      "가전제품",
+      "과일",
+      "의류",
+      "음식"
+    ],
+    "answer": "가전제품",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m9",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "월요일, 화요일, 수요일은 어떤 범주에 속할까요?",
+    "options": [
+      "요일",
+      "월",
+      "계절",
+      "시간"
+    ],
+    "answer": "요일",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_m10",
+    "domain": "semanticAssociation",
+    "difficulty": "medium",
+    "type": "category",
+    "prompt": "1월, 6월, 12월은 어떤 범주에 속할까요?",
+    "options": [
+      "월",
+      "요일",
+      "계절",
+      "시간"
+    ],
+    "answer": "월",
+    "instruction": "다음 세 단어가 같은 범주에 속하는 곳을 고르세요."
+  },
+  {
+    "id": "sem_h1",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 바다 → 파도 → 모래 → ?",
+    "options": [
+      "조개",
+      "사과",
+      "책",
+      "불"
+    ],
+    "answer": "조개",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h2",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 불 → 열 → 따뜻 → ?",
+    "options": [
+      "난로",
+      "책",
+      "바다",
+      "사과"
+    ],
+    "answer": "난로",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h3",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 책 → 읽다 → 도서관 → ?",
+    "options": [
+      "공부",
+      "잠",
+      "불",
+      "사과"
+    ],
+    "answer": "공부",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h4",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 꽃 → 피다 → 나비 → ?",
+    "options": [
+      "꿀",
+      "불",
+      "바다",
+      "책"
+    ],
+    "answer": "꿀",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h5",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 비 → 우산 → 빗물 → ?",
+    "options": [
+      "젖다",
+      "불",
+      "책",
+      "사과"
+    ],
+    "answer": "젖다",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h6",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 잠 → 베개 → 이불 → ?",
+    "options": [
+      "침대",
+      "불",
+      "바다",
+      "사과"
+    ],
+    "answer": "침대",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h7",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 사과 → 과일 → 시장 → ?",
+    "options": [
+      "장바구니",
+      "불",
+      "책",
+      "바다"
+    ],
+    "answer": "장바구니",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h8",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 불 → 촛불 → 빛 → ?",
+    "options": [
+      "어둠",
+      "책",
+      "사과",
+      "바다"
+    ],
+    "answer": "어둠",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h9",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 강 → 물 → 물고기 → ?",
+    "options": [
+      "그물",
+      "불",
+      "책",
+      "사과"
+    ],
+    "answer": "그물",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  },
+  {
+    "id": "sem_h10",
+    "domain": "semanticAssociation",
+    "difficulty": "hard",
+    "type": "chain",
+    "prompt": "다음 의미 연쇄에서 \"?\"에 알맞은 단어는? 불 → 연기 → 소화 → ?",
+    "options": [
+      "소방서",
+      "책",
+      "사과",
+      "바다"
+    ],
+    "answer": "소방서",
+    "instruction": "단어들이 의미로 연결되는 순서를 따라 다음 단어를 찾으세요."
+  }
+]

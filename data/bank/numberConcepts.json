@@ -1,0 +1,452 @@
+[
+  {
+    "id": "nc_e1",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "number-sequence",
+    "prompt": "다음 숫자 순서에서 빈 칸에 들어갈 숫자는 무엇인가요?\n1, 2, 3, 4, ?, 6, 7, 8, 9, 10",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "instruction": "1부터 10까지 숫자 순서를 보고 빈 칸에 알맞은 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e2",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "number-sequence",
+    "prompt": "다음 숫자 순서에서 빈 칸에 들어갈 숫자는 무엇인가요?\n1, 2, ?, 4, 5, 6, 7, 8, 9, 10",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "instruction": "1부터 10까지 숫자 순서를 보고 빈 칸에 알맞은 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e3",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "number-sequence",
+    "prompt": "다음 숫자 순서에서 빈 칸에 들어갈 숫자는 무엇인가요?\n1, 2, 3, 4, 5, 6, ?, 8, 9, 10",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "7",
+    "instruction": "1부터 10까지 숫자 순서를 보고 빈 칸에 알맞은 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e4",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "even-number",
+    "prompt": "다음 숫자 중 짝수는 무엇인가요?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "instruction": "2로 나누어 떨어지는 숫자(짝수)를 고르세요."
+  },
+  {
+    "id": "nc_e5",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "even-number",
+    "prompt": "다음 숫자 중 짝수는 무엇인가요?",
+    "options": [
+      "1",
+      "4",
+      "7",
+      "9"
+    ],
+    "answer": "4",
+    "instruction": "2로 나누어 떨어지는 숫자(짝수)를 고르세요."
+  },
+  {
+    "id": "nc_e6",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "even-number",
+    "prompt": "다음 숫자 중 짝수는 무엇인가요?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": "2",
+    "instruction": "2로 나누어 떨어지는 숫자(짝수)를 고르세요."
+  },
+  {
+    "id": "nc_e7",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "greater-than",
+    "prompt": "다음 중 5보다 큰 숫자는 무엇인가요?",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "1"
+    ],
+    "answer": "7",
+    "instruction": "5보다 큰 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e8",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "greater-than",
+    "prompt": "다음 중 5보다 큰 숫자는 무엇인가요?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "2"
+    ],
+    "answer": "6",
+    "instruction": "5보다 큰 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e9",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "greater-than",
+    "prompt": "다음 중 5보다 큰 숫자는 무엇인가요?",
+    "options": [
+      "1",
+      "5",
+      "9",
+      "4"
+    ],
+    "answer": "9",
+    "instruction": "5보다 큰 숫자를 고르세요."
+  },
+  {
+    "id": "nc_e10",
+    "domain": "numberConcepts",
+    "difficulty": "easy",
+    "type": "number-sequence",
+    "prompt": "다음 숫자 순서에서 빈 칸에 들어갈 숫자는 무엇인가요?\n1, 2, 3, 4, 5, 6, 7, 8, ?, 10",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": "9",
+    "instruction": "1부터 10까지 숫자 순서를 보고 빈 칸에 알맞은 숫자를 고르세요."
+  },
+  {
+    "id": "nc_m1",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-add",
+    "prompt": "23 + 15 = ?",
+    "options": [
+      "38",
+      "28",
+      "35",
+      "33"
+    ],
+    "answer": "38",
+    "instruction": "두 자리 수 덧셈을 풀이하세요."
+  },
+  {
+    "id": "nc_m2",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-add",
+    "prompt": "34 + 27 = ?",
+    "options": [
+      "61",
+      "51",
+      "64",
+      "57"
+    ],
+    "answer": "61",
+    "instruction": "두 자리 수 덧셈을 풀이하세요."
+  },
+  {
+    "id": "nc_m3",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-subtract",
+    "prompt": "58 - 24 = ?",
+    "options": [
+      "34",
+      "38",
+      "24",
+      "44"
+    ],
+    "answer": "34",
+    "instruction": "두 자리 수 뺄셈을 풀이하세요."
+  },
+  {
+    "id": "nc_m4",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-subtract",
+    "prompt": "76 - 39 = ?",
+    "options": [
+      "37",
+      "47",
+      "39",
+      "27"
+    ],
+    "answer": "37",
+    "instruction": "두 자리 수 뺄셈을 풀이하세요."
+  },
+  {
+    "id": "nc_m5",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-mixed",
+    "prompt": "45 + 38 - 12 = ?",
+    "options": [
+      "71",
+      "81",
+      "61",
+      "51"
+    ],
+    "answer": "71",
+    "instruction": "덧셈과 뺄셈을 차례대로 풀이하세요."
+  },
+  {
+    "id": "nc_m6",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "change-calculation",
+    "prompt": "물건 값이 8,500원입니다. 10,000원을 내면 거스름돈은 얼마인가요?",
+    "options": [
+      "1,500원",
+      "2,000원",
+      "2,500원",
+      "3,000원"
+    ],
+    "answer": "1,500원",
+    "instruction": "낸 돈에서 물건 값을 빼어 거스름돈을 구하세요."
+  },
+  {
+    "id": "nc_m7",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "change-calculation",
+    "prompt": "물건 값이 3,200원입니다. 5,000원을 내면 거스름돈은 얼마인가요?",
+    "options": [
+      "1,800원",
+      "2,200원",
+      "1,200원",
+      "2,800원"
+    ],
+    "answer": "1,800원",
+    "instruction": "낸 돈에서 물건 값을 빼어 거스름돈을 구하세요."
+  },
+  {
+    "id": "nc_m8",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "change-calculation",
+    "prompt": "물건 값이 6,700원입니다. 10,000원을 내면 거스름돈은 얼마인가요?",
+    "options": [
+      "3,300원",
+      "4,300원",
+      "2,300원",
+      "3,800원"
+    ],
+    "answer": "3,300원",
+    "instruction": "낸 돈에서 물건 값을 빼어 거스름돈을 구하세요."
+  },
+  {
+    "id": "nc_m9",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "change-calculation",
+    "prompt": "물건 값이 12,500원입니다. 20,000원을 내면 거스름돈은 얼마인가요?",
+    "options": [
+      "7,500원",
+      "8,500원",
+      "6,500원",
+      "9,500원"
+    ],
+    "answer": "7,500원",
+    "instruction": "낸 돈에서 물건 값을 빼어 거스름돈을 구하세요."
+  },
+  {
+    "id": "nc_m10",
+    "domain": "numberConcepts",
+    "difficulty": "medium",
+    "type": "two-digit-mixed",
+    "prompt": "29 + 47 - 15 = ?",
+    "options": [
+      "61",
+      "71",
+      "51",
+      "41"
+    ],
+    "answer": "61",
+    "instruction": "덧셈과 뺄셈을 차례대로 풀이하세요."
+  },
+  {
+    "id": "nc_h1",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "date-calculation",
+    "prompt": "오늘이 3월 10일입니다. 5일 후는 몇 월 며칠일까요?",
+    "options": [
+      "3월 15일",
+      "3월 5일",
+      "4월 15일",
+      "3월 20일"
+    ],
+    "answer": "3월 15일",
+    "instruction": "오늘 날짜에서 며칠 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h2",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "date-calculation",
+    "prompt": "오늘이 1월 25일입니다. 10일 후는 몇 월 며칠일까요?",
+    "options": [
+      "2월 4일",
+      "2월 5일",
+      "1월 35일",
+      "3월 5일"
+    ],
+    "answer": "2월 4일",
+    "instruction": "오늘 날짜에서 며칠 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h3",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "date-calculation",
+    "prompt": "오늘이 12월 28일입니다. 6일 후는 몇 월 며칠일까요?",
+    "options": [
+      "1월 3일",
+      "1월 4일",
+      "12월 34일",
+      "2월 3일"
+    ],
+    "answer": "1월 3일",
+    "instruction": "오늘 날짜에서 며칠 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h4",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "time-calculation",
+    "prompt": "오전 9시 30분에 2시간 15분 후는 몇 시 몇 분일까요?",
+    "options": [
+      "오전 11시 45분",
+      "오전 11시 15분",
+      "오후 11시 45분",
+      "오전 10시 45분"
+    ],
+    "answer": "오전 11시 45분",
+    "instruction": "시각에서 몇 시간 몇 분 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h5",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "time-calculation",
+    "prompt": "오후 2시 45분에 1시간 30분 후는 몇 시 몇 분일까요?",
+    "options": [
+      "오후 4시 15분",
+      "오후 3시 15분",
+      "오후 4시 45분",
+      "오전 4시 15분"
+    ],
+    "answer": "오후 4시 15분",
+    "instruction": "시각에서 몇 시간 몇 분 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h6",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "time-calculation",
+    "prompt": "오전 7시 20분에 3시간 40분 후는 몇 시 몇 분일까요?",
+    "options": [
+      "오전 11시",
+      "오전 11시 20분",
+      "오후 11시",
+      "오전 10시"
+    ],
+    "answer": "오전 11시",
+    "instruction": "시각에서 몇 시간 몇 분 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h7",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "time-calculation",
+    "prompt": "오후 5시 50분에 40분 후는 몇 시 몇 분일까요?",
+    "options": [
+      "오후 6시 30분",
+      "오후 6시 10분",
+      "오후 6시 20분",
+      "오후 5시 30분"
+    ],
+    "answer": "오후 6시 30분",
+    "instruction": "시각에서 몇 시간 몇 분 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h8",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "date-calculation",
+    "prompt": "오늘이 5월 30일입니다. 3일 후는 몇 월 며칠일까요?",
+    "options": [
+      "6월 2일",
+      "6월 3일",
+      "5월 33일",
+      "7월 2일"
+    ],
+    "answer": "6월 2일",
+    "instruction": "오늘 날짜에서 며칠 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h9",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "time-calculation",
+    "prompt": "오전 10시 10분에 2시간 50분 후는 몇 시 몇 분일까요?",
+    "options": [
+      "오전 1시",
+      "오후 1시",
+      "오후 12시",
+      "오전 12시"
+    ],
+    "answer": "오후 1시",
+    "instruction": "시각에서 몇 시간 몇 분 후를 계산해 보세요."
+  },
+  {
+    "id": "nc_h10",
+    "domain": "numberConcepts",
+    "difficulty": "hard",
+    "type": "date-calculation",
+    "prompt": "오늘이 11월 30일입니다. 3일 후는 몇 월 며칠일까요?",
+    "options": [
+      "12월 3일",
+      "12월 2일",
+      "11월 33일",
+      "1월 3일"
+    ],
+    "answer": "12월 3일",
+    "instruction": "오늘 날짜에서 며칠 후를 계산해 보세요."
+  }
+]

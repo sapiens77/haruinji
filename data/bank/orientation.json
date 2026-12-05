@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ori_e1",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "오늘은 2026년 10월 25일입니다. 오늘은 며칠입니까?",
+    "options": [
+      "20일",
+      "25일",
+      "30일",
+      "15일"
+    ],
+    "answer": "25일",
+    "instruction": "큰 글씨 달력을 함께 보며 '오늘은 며칠이지?' 하고 물어보세요. 맞히지 못하면 보호자가 날짜를 짚어 읽어 주고 다시 한 번 말해 보도록 권유합니다."
+  },
+  {
+    "id": "ori_e2",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "오늘은 일요일입니다. 오늘은 무슨 요일입니까?",
+    "options": [
+      "토요일",
+      "일요일",
+      "월요일",
+      "금요일"
+    ],
+    "answer": "일요일",
+    "instruction": "요일 카드나 달력을 보여 주며 오늘 요일을 확인하게 합니다."
+  },
+  {
+    "id": "ori_e3",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "지금은 가을입니다. 지금은 어느 계절입니까?",
+    "options": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "answer": "가을",
+    "instruction": "바깥 날씨나 나무 잎 색깔, 입는 옷차림 등을 함께 이야기하며 계절을 떠올리게 합니다."
+  },
+  {
+    "id": "ori_e4",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "하루는 모두 몇 시간입니까?",
+    "options": [
+      "12시간",
+      "24시간",
+      "36시간",
+      "48시간"
+    ],
+    "answer": "24시간",
+    "instruction": "시계판을 가리키며 하루가 한 바퀴 도는 시간을 설명해 줍니다."
+  },
+  {
+    "id": "ori_e5",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "일주일은 모두 며칠입니까?",
+    "options": [
+      "5일",
+      "6일",
+      "7일",
+      "8일"
+    ],
+    "answer": "7일",
+    "instruction": "요일 이름을 차례대로 말하게 한 뒤 일주일 전체 날짜를 세어 봅니다."
+  },
+  {
+    "id": "ori_e6",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "1년은 모두 몇 개월입니까?",
+    "options": [
+      "10개월",
+      "11개월",
+      "12개월",
+      "13개월"
+    ],
+    "answer": "12개월",
+    "instruction": "1월부터 12월까지 월 이름을 순서대로 말해 보게 합니다."
+  },
+  {
+    "id": "ori_e7",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "아침 식사 뒤에 먹는 식사는 무엇입니까?",
+    "options": [
+      "아침",
+      "점심",
+      "저녁",
+      "간식"
+    ],
+    "answer": "점심",
+    "instruction": "하루 세 끼 식사의 순서를 그림 카드로 짚어 보며 확인합니다."
+  },
+  {
+    "id": "ori_e8",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "시계에서 긴 바늘은 무엇을 가리킵니까?",
+    "options": [
+      "시",
+      "분",
+      "초",
+      "요일"
+    ],
+    "answer": "분",
+    "instruction": "실제 시계를 보여 주며 '긴 바늘(분침)'과 '짧은 바늘(시침)'의 차이를 설명합니다."
+  },
+  {
+    "id": "ori_e9",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "open-ended",
+    "prompt": "오전은 해가 떠 있고 밝은 시간입니까, 아니면 해가 지고 어두운 시간입니까?",
+    "answer": "해가 떠 있고 밝은 시간",
+    "instruction": "창 밖이나 조명을 보며 낮(오전)과 밤(오후·밤)의 차이를 이야기합니다."
+  },
+  {
+    "id": "ori_e10",
+    "domain": "orientation",
+    "difficulty": "easy",
+    "type": "open-ended",
+    "prompt": "사람들이 잠을 자는 시간은 대개 낮입니까, 밤입니까?",
+    "answer": "밤",
+    "instruction": "하루 중 잠드는 시간과 일어나는 시간을 함께 정리해 봅니다."
+  },
+  {
+    "id": "ori_m1",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "지금 시계에 표시된 시각은 몇 시 몇 분입니까?",
+    "answer": "[세션 당시의 실제 시각]",
+    "instruction": "보호자가 벽시계·손목시계·휴대폰 시계를 보여 주며 환자에게 시각을 말하게 하고, 정답 여부를 확인해 기록합니다."
+  },
+  {
+    "id": "ori_m2",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "지금이 오전입니까, 오후입니까?",
+    "answer": "[현재 시각에 따른 오전/오후]",
+    "instruction": "현재 시각과 함께 '오전은 낮 시간, 오후는 점심 이후 시간'임을 상기시킵니다."
+  },
+  {
+    "id": "ori_m3",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "여기는 어디입니까? (이곳의 이름이나 종류를 말해보세요.)",
+    "answer": "[사용 중인 기관명, 예: 인지재활센터·병원·집]",
+    "instruction": "출입구나 방 안내판을 함께 보며 '여기가 어디인지' 말해 보게 합니다."
+  },
+  {
+    "id": "ori_m4",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "이 방은 무엇을 하는 곳입니까? (예: 치료받는 곳, 쉬는 곳, 식사하는 곳)",
+    "answer": "[해당 공간의 용도]",
+    "instruction": "방의 가구나 비치된 물건을 보며 공간의 목적을 유도합니다."
+  },
+  {
+    "id": "ori_m5",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "지금 당신과 함께 앉아 계신 분은 누구입니까? (관계를 말해보세요.)",
+    "answer": "[동반자와의 관계, 예: 아들·딸·배우자·치료사]",
+    "instruction": "함께 앉은 분을 가리키며 '이 분과 어떤 사이인지' 하고 물어봅니다."
+  },
+  {
+    "id": "ori_m6",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "함께 계신 분의 성함을 불러 보세요.",
+    "answer": "[동반자 성함]",
+    "instruction": "성함을 말하기 어려우면 보호자가 이름을 먼저 불러 주고 따라 말하게 합니다."
+  },
+  {
+    "id": "ori_m7",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "오늘 여기서 주로 어떤 활동을 하고 있습니까? (예: 인지훈련, 운동, 휴식)",
+    "answer": "[실제로 진행 중인 활동]",
+    "instruction": "오늘의 프로그램 표를 보여 주며 현재 활동을 확인하게 합니다."
+  },
+  {
+    "id": "ori_m8",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "open-ended",
+    "prompt": "당신의 성함은 무엇입니까?",
+    "answer": "[환자 본인 성함]",
+    "instruction": "이름을 말하기 어려우면 보호자가 이름을 불러 주고, 이름표나 명찰을 보여 줍니다."
+  },
+  {
+    "id": "ori_m9",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "다음 중 '부부' 관계에 있는 사람은 누구입니까?",
+    "options": [
+      "아버지와 어머니",
+      "할아버지와 손자",
+      "이웃과 친구",
+      "의사와 환자"
+    ],
+    "answer": "아버지와 어머니",
+    "instruction": "가족 관계 그림 카드를 보며 '부부는 어떤 사이인지' 설명합니다."
+  },
+  {
+    "id": "ori_m10",
+    "domain": "orientation",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "자신의 아들은 당신과 어떤 관계입니까?",
+    "options": [
+      "자식",
+      "형제",
+      "이웃",
+      "친척"
+    ],
+    "answer": "자식",
+    "instruction": "가족도 관계 중 하나임을 일깨워 줍니다."
+  },
+  {
+    "id": "ori_h11",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "한글날은 매년 몇 월 며칠입니까?",
+    "options": [
+      "8월 15일",
+      "10월 9일",
+      "3월 1일",
+      "12월 25일"
+    ],
+    "answer": "10월 9일",
+    "instruction": "달력에서 10월 9일을 찾아 한글날과 연결해 봅니다."
+  },
+  {
+    "id": "ori_h2",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "대한민국의 수도는 어디입니까?",
+    "options": [
+      "부산",
+      "서울",
+      "인천",
+      "대구"
+    ],
+    "answer": "서울",
+    "instruction": "대한민국 지도나 수도 서울에 관한 사진을 보여 줍니다."
+  },
+  {
+    "id": "ori_h3",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "open-ended",
+    "prompt": "광복절은 매년 몇 월 며칠입니까?",
+    "answer": "8월 15일",
+    "instruction": "태극기 게양일과 연결해 이야기해 봅니다."
+  },
+  {
+    "id": "ori_h4",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "6.25 전쟁이 일어난 해는 언제입니까?",
+    "options": [
+      "1945년",
+      "1950년",
+      "1960년",
+      "1970년"
+    ],
+    "answer": "1950년",
+    "instruction": "전쟁 경험이 있는 어르신라면 추억을 나누게 하되, 정답 확인은 차분하게 합니다."
+  },
+  {
+    "id": "ori_h5",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "대한민국 제1대 대통령은 누구입니까?",
+    "options": [
+      "이승만",
+      "윤보선",
+      "박정희",
+      "전두환"
+    ],
+    "answer": "이승만",
+    "instruction": "역사 교과서나 뉴스에서 접한 이름인지 물어봅니다."
+  },
+  {
+    "id": "ori_h6",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "open-ended",
+    "prompt": "당신은 몇 년도에 태어나셨습니까?",
+    "answer": "[환자 본인의 출생 연도]",
+    "instruction": "출생 연도를 확인한 후 만 나이를 함께 계산해 봅니다."
+  },
+  {
+    "id": "ori_h7",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "open-ended",
+    "prompt": "만 나이는 몇 살입니까?",
+    "answer": "[계산된 만 나이]",
+    "instruction": "올해 연도에서 출생 연도를 빼서 만 나이를 산출합니다."
+  },
+  {
+    "id": "ori_h8",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "open-ended",
+    "prompt": "젊으실 때 주로 일하셨던 직업은 무엇입니까?",
+    "answer": "[환자 본인의 과거 직업]",
+    "instruction": "과거 직업을 추억하게 하며 인지 자극과 정서적 안정을 돕습니다."
+  },
+  {
+    "id": "ori_h9",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "open-ended",
+    "prompt": "결혼하신 해는 언제입니까? (기억나신다면 답해 주세요.)",
+    "answer": "[결혼 연도]",
+    "instruction": "결혼기념일과 연결해 이야기하면 정서적 유대감이 높아집니다."
+  },
+  {
+    "id": "ori_h10",
+    "domain": "orientation",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "태극기 중앙에 그려진 문양은 무엇입니까?",
+    "options": [
+      "태극",
+      "무궁화",
+      "한글",
+      "지리산"
+    ],
+    "answer": "태극",
+    "instruction": "태극기 그림을 보여 주며 가운데 태극 문양과 네 개의 괘를 설명합니다."
+  }
+]

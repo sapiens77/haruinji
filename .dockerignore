@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.github
+.npm
+.reports
+npm-debug.log
+.DS_Store

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "sa_e1",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "그림판에 사과, 바나나, 포도, 수박 네 가지 과일이 함께 그려져 있습니다. 그중에서 **사과**만 찾아 동그라미 치세요.",
+    "options": [
+      "사과",
+      "바나나",
+      "포도",
+      "수박"
+    ],
+    "answer": "사과",
+    "instruction": "목표 사물 '사과'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e2",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "책상 위 그림에 시계, 책, 연필, 지우개가 함께 놓여 있습니다. 그중에서 **시계**만 찾아 동그라미 치세요.",
+    "options": [
+      "시계",
+      "책",
+      "연필",
+      "지우개"
+    ],
+    "answer": "시계",
+    "instruction": "목표 사물 '시계'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e3",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "현관문 앞에 우산, 신발, 모자, 양말이 함께 그려져 있습니다. 그중에서 **우산**만 찾아 동그라미 치세요.",
+    "options": [
+      "우산",
+      "신발",
+      "모자",
+      "양말"
+    ],
+    "answer": "우산",
+    "instruction": "목표 사물 '우산'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e4",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "농장 그림에 강아지, 고양이, 토끼, 병아리 네 마리가 함께 있습니다. 그중에서 **강아지**만 찾아 동그라미 치세요.",
+    "options": [
+      "강아지",
+      "고양이",
+      "토끼",
+      "병아리"
+    ],
+    "answer": "강아지",
+    "instruction": "목표 동물 '강아지'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e5",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "식탁 그림에 컵, 숟가락, 젓가락, 접시가 함께 차려져 있습니다. 그중에서 **컵**만 찾아 동그라미 치세요.",
+    "options": [
+      "컵",
+      "숟가락",
+      "젓가락",
+      "접시"
+    ],
+    "answer": "컵",
+    "instruction": "목표 사물 '컵'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e6",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "방 그림에 문, 창문, 거울, 선반이 함께 그려져 있습니다. 그중에서 **문**만 찾아 동그라미 치세요.",
+    "options": [
+      "문",
+      "창문",
+      "거울",
+      "선반"
+    ],
+    "answer": "문",
+    "instruction": "목표 사물 '문'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e7",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "들판 그림에 꽃, 나무, 풀, 바위가 함께 그려져 있습니다. 그중에서 **꽃**만 찾아 동그라미 치세요.",
+    "options": [
+      "꽃",
+      "나무",
+      "풀",
+      "바위"
+    ],
+    "answer": "꽃",
+    "instruction": "목표 사물 '꽃'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e8",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "도로 그림에 버스, 자동차, 자전거, 오토바이가 함께 달리고 있습니다. 그중에서 **버스**만 찾아 동그라미 치세요.",
+    "options": [
+      "버스",
+      "자동차",
+      "자전거",
+      "오토바이"
+    ],
+    "answer": "버스",
+    "instruction": "목표 교통수단 '버스'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e9",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "동물원 그림에 물고기, 새, 곤충, 거북이 함께 그려져 있습니다. 그중에서 **물고기**만 찾아 동그라미 치세요.",
+    "options": [
+      "물고기",
+      "새",
+      "곤충",
+      "거북"
+    ],
+    "answer": "물고기",
+    "instruction": "목표 동물 '물고기'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_e10",
+    "domain": "selectiveAttention",
+    "difficulty": "easy",
+    "type": "pictureSearch",
+    "prompt": "공원 그림에 우체통, 가로등, 신호등, 벤치가 함께 그려져 있습니다. 그중에서 **우체통**만 찾아 동그라미 치세요.",
+    "options": [
+      "우체통",
+      "가로등",
+      "신호등",
+      "벤치"
+    ],
+    "answer": "우체통",
+    "instruction": "목표 시설물 '우체통'만을 골라 표시하세요."
+  },
+  {
+    "id": "sa_m1",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 한글 자음 판에서 **'ㅁ'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\nㄱ ㄴ ㄷ ㄹ ㅁ ㅂ\nㅅ ㅇ ㅈ ㅊ ㅋ ㅌ\nㅍ ㅎ ㄲ ㄸ ㅃ ㅆ\nㅁ ㄱ ㄴ ㄷ ㄹ ㅁ\nㅂ ㅅ ㅇ ㅈ ㅊ ㅋ\nㅌ ㅍ ㅎ ㅁ ㄱ ㄴ",
+    "options": [
+      "3개",
+      "4개",
+      "5개",
+      "6개"
+    ],
+    "answer": 4,
+    "instruction": "목표 자음 'ㅁ'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m2",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 음절 판에서 **'사'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\n사 상 서 삼 사 수\n시 쓰 어 여 오 우\n반 판 탄 잡 망 사\n사 소 수 시 쓰 어\n추 카 타 파 하 사",
+    "options": [
+      "4개",
+      "5개",
+      "6개",
+      "7개"
+    ],
+    "answer": 5,
+    "instruction": "목표 음절 '사'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m3",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 음절 판에서 **'호'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\n호 화 후 휘 황 홍\n혀 혜 호 혼 훈 훤\n후 휘 황 혀 혜 호\n홍 훈 훤 혀 혜 후\n호 후 휘 황 홍 훈\n혀 혜 후 휘 황 홍",
+    "options": [
+      "3개",
+      "4개",
+      "5개",
+      "6개"
+    ],
+    "answer": 4,
+    "instruction": "목표 음절 '호'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m4",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 음절 판에서 **'만'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\n만 반 판 탄 잡 망\n반 판 탄 잡 망 만\n탄 잡 망 만 반 판\n잡 망 만 반 판 탄\n망 만 반 판 탄 잡\n만 반 판 탄 잡 망",
+    "options": [
+      "5개",
+      "6개",
+      "7개",
+      "8개"
+    ],
+    "answer": 6,
+    "instruction": "목표 음절 '만'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m5",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 모음 판에서 **'어'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\n어 여 오 유 으 어\n여 오 유 으 어 여\n오 유 으 어 여 오\n유 으 어 여 오 유\n으 어 여 오 유 으\n어 여 오 유 으 어",
+    "options": [
+      "6개",
+      "7개",
+      "8개",
+      "9개"
+    ],
+    "answer": 8,
+    "instruction": "목표 모음 '어'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m6",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 한글 음절 판에서 **'천'**만 모두 찾아 동그라미 친 뒤, 총 몇 개인지 적어보세요.\n천 청 첫 천 척\n청 첫 천 척 천\n첫 천 척 천 청\n천 척 천 청 첫\n척 천 청 첫 천",
+    "options": [
+      "8개",
+      "9개",
+      "10개",
+      "11개"
+    ],
+    "answer": 10,
+    "instruction": "목표 음절 '천'의 출현 횟수를 세어 보세요."
+  },
+  {
+    "id": "sa_m7",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 단어 목록에서 **'교통'**만 모두 찾아 동그라미 치세요.\n교통 / 배송 / 누락 / 포함 / 교통 / 취소 / 포함 / 환불 / 지연 / 교통 / 반품",
+    "options": [
+      "1개",
+      "2개",
+      "3개",
+      "4개"
+    ],
+    "answer": 3,
+    "instruction": "문장 속에서 목표 단어 '교통'만 골라 세어 보세요."
+  },
+  {
+    "id": "sa_m8",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 문자판에서 숫자 **'7'**만 모두 찾아 동그라미 치세요.\nA 7 B 2 C\n9 D 7 E 1\nF 3 7 G 7\nH 7 I 4 J\nK 8 L 7 M",
+    "options": [
+      "3개",
+      "4개",
+      "5개",
+      "6개"
+    ],
+    "answer": 6,
+    "instruction": "문자와 숫자가 섞인 판에서 목표 숫자 '7'만을 세어 보세요."
+  },
+  {
+    "id": "sa_m9",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 순서 기호 판에서 **'②'**만 모두 찾아 동그라미 치세요.\n① ② ③ ④ ⑤\n⑥ ② ⑧ ② ⑩\n② ⑫ ⑭ ⑯ ②\n⑱ ⑲ ② ㉒ ㉓\n② ㉕ ㉖ ㉗ ㉘",
+    "options": [
+      "4개",
+      "5개",
+      "6개",
+      "7개"
+    ],
+    "answer": 7,
+    "instruction": "서로 비슷한 순서 기호 사이에서 목표 '②'만을 골라 세어 보세요."
+  },
+  {
+    "id": "sa_m10",
+    "domain": "selectiveAttention",
+    "difficulty": "medium",
+    "type": "letterCancellation",
+    "prompt": "다음 단어 목록에서 **'포함'**이라는 단어가 들어간 항목만 모두 찾아 동그라미 치세요.\n포함 / 배송 / 누락 / 포함 / 취소 / 포함 / 환불 / 지연 / 포함 / 반품",
+    "options": [
+      "2개",
+      "3개",
+      "4개",
+      "5개"
+    ],
+    "answer": 4,
+    "instruction": "유사한 단어 속에서 목표 단어 '포함'만을 골라 세어 보세요."
+  },
+  {
+    "id": "sa_h1",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '빨강', 글자 색: 파랑",
+    "options": [
+      "빨강",
+      "파랑",
+      "초록",
+      "노랑"
+    ],
+    "answer": "파랑",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h2",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '파랑', 글자 색: 빨강",
+    "options": [
+      "빨강",
+      "파랑",
+      "초록",
+      "노랑"
+    ],
+    "answer": "빨강",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h3",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '초록', 글자 색: 노랑",
+    "options": [
+      "빨강",
+      "파랑",
+      "초록",
+      "노랑"
+    ],
+    "answer": "노랑",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h4",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '노랑', 글자 색: 초록",
+    "options": [
+      "빨강",
+      "파랑",
+      "초록",
+      "노랑"
+    ],
+    "answer": "초록",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h5",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '검정', 글자 색: 하양",
+    "options": [
+      "검정",
+      "하양",
+      "보라",
+      "주황"
+    ],
+    "answer": "하양",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h6",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '하양', 글자 색: 검정",
+    "options": [
+      "검정",
+      "하양",
+      "보라",
+      "주황"
+    ],
+    "answer": "검정",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h7",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '보라', 글자 색: 주황",
+    "options": [
+      "보라",
+      "주황",
+      "분홍",
+      "회색"
+    ],
+    "answer": "주황",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h8",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '주황', 글자 색: 분홍",
+    "options": [
+      "보라",
+      "주황",
+      "분홍",
+      "회색"
+    ],
+    "answer": "분홍",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h9",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '분홍', 글자 색: 보라",
+    "options": [
+      "보라",
+      "주황",
+      "분홍",
+      "회색"
+    ],
+    "answer": "보라",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  },
+  {
+    "id": "sa_h10",
+    "domain": "selectiveAttention",
+    "difficulty": "hard",
+    "type": "stroop",
+    "prompt": "다음 단어의 **글자 색깔**을 고르세요. (단어의 뜻이 아닌, 글자 자체의 색입니다.) 단어: '회색', 글자 색: 빨강",
+    "options": [
+      "빨강",
+      "파랑",
+      "초록",
+      "회색"
+    ],
+    "answer": "빨강",
+    "instruction": "단어의 의미는 무시하고 인쇄된 글자의 색상만 선택하세요."
+  }
+]

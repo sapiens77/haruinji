@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question Bank Review Checklist (Korean)
+    url: https://github.com/sapiens77/haruinji/blob/main/docs/BANK_REVIEW_CHECKLIST.md
+    about: Guidelines for reviewing cognitive bank questions and non-diagnostic wording rules.
